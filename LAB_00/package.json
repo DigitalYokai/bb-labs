@@ -1,0 +1,15 @@
+{
+  "name": "lab_00",
+  "version": "1.0.0",
+  "description": "bb lab 0",
+  "license": "ISC",
+  "author": "Digital Yokai",
+  "type": "js",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
